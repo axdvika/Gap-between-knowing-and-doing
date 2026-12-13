@@ -1,0 +1,6 @@
+{
+  "name": "InspireMinds Student Platform",
+  "description": "Small, science-backed activities that help college students beat procrastination, ease exam stress, focus deeper, and build habits that stick.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
